@@ -1,0 +1,29 @@
+# ===== 源码说明书（含真实密码/密钥，不提交）=====
+源码说明书.docx
+*.docx
+
+# ===== 敏感配置文件（使用示例文件替代）=====
+**/application-dev.properties
+**/application-pro.properties
+**/.env
+**/.env.*
+*.pem
+*.key
+
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+target/
+build/
+*.log
+
+# ===== IDE / 编辑器 =====
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
